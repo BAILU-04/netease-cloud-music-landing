@@ -17,9 +17,9 @@
     // 1. A small cover preview follows each collection title. Its position is
     // eased, clamped inside the viewport and never intercepts the real link.
     const previews = [
-      ['assets/album-xiaomeng.jpg', '独立音乐 / 清醒梦境'],
-      ['assets/landlords-cat.jpg', '城市民谣 / 城市慢行'],
-      ['assets/album-xiaowang.jpg', '夜晚歌单 / 夜晚独白']
+      ['assets/covers/dreams-become-real.svg', '氛围音乐 / 清醒梦境'],
+      ['assets/covers/carefree.svg', '轻快日常 / 城市慢行'],
+      ['assets/covers/night-on-the-docks.svg', '夜色爵士 / 夜晚独白']
     ];
     const collectionLinks = [...collection.querySelectorAll('.collection-intro nav a')];
     const follower = document.createElement('div');

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+  <title id="title">ACID TRUMPET — Kevin MacLeod</title>
+  <desc id="desc">Original abstract geometric cover in #cdd947 and #ee7544.</desc>
+  <defs><clipPath id="art"><rect x="52" y="266" width="696" height="408"/></clipPath></defs>
+  <rect width="800" height="800" fill="#cdd947"/>
+  <g fill="#222b22" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="54" y="55" font-size="13" font-weight="500" letter-spacing="3">ELECTRIC BRASS</text>
+    <text x="746" y="55" text-anchor="end" font-size="14" letter-spacing="2">08 / 16</text>
+    <text x="49" y="143" font-size="64" font-weight="600" letter-spacing="-3">ACID</text><text x="49" y="210" font-size="64" font-weight="600" letter-spacing="-3">TRUMPET</text>
+  </g>
+  <g clip-path="url(#art)"><g transform="translate(0 257)"><path d="M67 377V108q0-59 61-59h247q99 0 99 99v58q0 83-87 83H271" fill="none" stroke="#222b22" stroke-width="12"/><path d="M100 377V104q0-59 61-59h257q99 0 99 99v77q0 83-87 83H286" fill="none" stroke="#222b22" stroke-width="12"/><path d="M133 377V100q0-59 61-59h267q99 0 99 99v96q0 83-87 83H301" fill="none" stroke="#222b22" stroke-width="12"/><path d="M166 377V96q0-59 61-59h277q99 0 99 99v115q0 83-87 83H316" fill="none" stroke="#222b22" stroke-width="12"/><path d="M199 377V92q0-59 61-59h287q99 0 99 99v134q0 83-87 83H331" fill="none" stroke="#222b22" stroke-width="12"/><path d="M232 377V88q0-59 61-59h297q99 0 99 99v153q0 83-87 83H346" fill="none" stroke="#222b22" stroke-width="12"/><circle cx="646" cy="344" r="68" fill="#ee7544" /><circle cx="646" cy="344" r="24" fill="#cdd947" /></g></g>
+  <path d="M54 706H746" stroke="#222b22" stroke-opacity=".4"/>
+  <g fill="#222b22" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="54" y="748" font-size="22" font-weight="500" letter-spacing=".3">Kevin MacLeod</text>
+    <text x="746" y="748" text-anchor="end" font-size="11" letter-spacing="2">LISTEN CLOSELY</text>
+  </g>
+</svg>

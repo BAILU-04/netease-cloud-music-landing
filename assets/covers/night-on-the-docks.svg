@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+  <title id="title">NIGHT ON THE DOCKS — SAX — Kevin MacLeod</title>
+  <desc id="desc">Original abstract geometric cover in #172d3a and #d7ab6f.</desc>
+  <defs><clipPath id="art"><rect x="52" y="266" width="696" height="408"/></clipPath></defs>
+  <rect width="800" height="800" fill="#172d3a"/>
+  <g fill="#ece0c5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="54" y="55" font-size="13" font-weight="500" letter-spacing="3">CITY AFTER DARK</text>
+    <text x="746" y="55" text-anchor="end" font-size="14" letter-spacing="2">09 / 16</text>
+    <text x="49" y="143" font-size="51" font-weight="600" letter-spacing="-3">NIGHT ON</text><text x="49" y="210" font-size="51" font-weight="600" letter-spacing="-3">THE DOCKS — SAX</text>
+  </g>
+  <g clip-path="url(#art)"><g transform="translate(0 257)"><circle cx="517" cy="115" r="103" fill="#d7ab6f" /><circle cx="554" cy="88" r="95" fill="#172d3a" /><line x1="68" y1="246" x2="732" y2="246" stroke="#ece0c5" stroke-width="1" /><rect x="430" y="264" width="151" height="6" fill="#d7ab6f" opacity="0.85"/><rect x="420" y="279" width="167" height="5.65" fill="#d7ab6f" opacity="0.78"/><rect x="410" y="294" width="183" height="5.3" fill="#d7ab6f" opacity="0.71"/><rect x="400" y="309" width="199" height="4.95" fill="#d7ab6f" opacity="0.6399999999999999"/><rect x="390" y="324" width="215" height="4.6" fill="#d7ab6f" opacity="0.57"/><rect x="380" y="339" width="231" height="4.25" fill="#d7ab6f" opacity="0.49999999999999994"/><rect x="370" y="354" width="247" height="3.9000000000000004" fill="#d7ab6f" opacity="0.42999999999999994"/><rect x="360" y="369" width="263" height="3.5500000000000003" fill="#d7ab6f" opacity="0.35999999999999993"/><rect x="350" y="384" width="279" height="3.2" fill="#d7ab6f" opacity="0.2899999999999999"/><rect x="340" y="399" width="295" height="2.85" fill="#d7ab6f" opacity="0.21999999999999986"/><path d="M92 390V192h15v198" fill="#0b202b"/><path d="M127 390V209h15v181" fill="#0b202b"/><path d="M162 390V226h15v164" fill="#0b202b"/><path d="M197 390V192h15v198" fill="#0b202b"/><path d="M232 390V209h15v181" fill="#0b202b"/><path d="M267 390V226h15v164" fill="#0b202b"/><path d="M302 390V192h15v198" fill="#0b202b"/><path d="M66 320 336 294 337 318 66 346Z" fill="#ece0c5"/></g></g>
+  <path d="M54 706H746" stroke="#ece0c5" stroke-opacity=".4"/>
+  <g fill="#ece0c5" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="54" y="748" font-size="22" font-weight="500" letter-spacing=".3">Kevin MacLeod</text>
+    <text x="746" y="748" text-anchor="end" font-size="11" letter-spacing="2">LISTEN CLOSELY</text>
+  </g>
+</svg>

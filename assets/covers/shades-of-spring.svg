@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+  <title id="title">SHADES OF SPRING — Kevin MacLeod</title>
+  <desc id="desc">Original abstract geometric cover in #c2d9bc and #ed8a8f.</desc>
+  <defs><clipPath id="art"><rect x="52" y="266" width="696" height="408"/></clipPath></defs>
+  <rect width="800" height="800" fill="#c2d9bc"/>
+  <g fill="#3e5946" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="54" y="55" font-size="13" font-weight="500" letter-spacing="3">NEW LEAVES</text>
+    <text x="746" y="55" text-anchor="end" font-size="14" letter-spacing="2">10 / 16</text>
+    <text x="49" y="143" font-size="64" font-weight="600" letter-spacing="-3">SHADES</text><text x="49" y="210" font-size="64" font-weight="600" letter-spacing="-3">OF SPRING</text>
+  </g>
+  <g clip-path="url(#art)"><g transform="translate(0 257)"><g transform="translate(155 247)"><ellipse cx="0" cy="-66" rx="44" ry="67" fill="#ed8a8f" transform="rotate(0)"/><ellipse cx="0" cy="-66" rx="44" ry="67" fill="#ed8a8f" transform="rotate(72)"/><ellipse cx="0" cy="-66" rx="44" ry="67" fill="#ed8a8f" transform="rotate(144)"/><ellipse cx="0" cy="-66" rx="44" ry="67" fill="#ed8a8f" transform="rotate(216)"/><ellipse cx="0" cy="-66" rx="44" ry="67" fill="#ed8a8f" transform="rotate(288)"/><circle cx="0" cy="0" r="31" fill="#3e5946" /></g><g transform="translate(399 143)"><ellipse cx="0" cy="-66" rx="44" ry="67" fill="#f4edcc" transform="rotate(0)"/><ellipse cx="0" cy="-66" rx="44" ry="67" fill="#f4edcc" transform="rotate(72)"/><ellipse cx="0" cy="-66" rx="44" ry="67" fill="#f4edcc" transform="rotate(144)"/><ellipse cx="0" cy="-66" rx="44" ry="67" fill="#f4edcc" transform="rotate(216)"/><ellipse cx="0" cy="-66" rx="44" ry="67" fill="#f4edcc" transform="rotate(288)"/><circle cx="0" cy="0" r="31" fill="#3e5946" /></g><g transform="translate(643 247)"><ellipse cx="0" cy="-66" rx="44" ry="67" fill="#ed8a8f" transform="rotate(0)"/><ellipse cx="0" cy="-66" rx="44" ry="67" fill="#ed8a8f" transform="rotate(72)"/><ellipse cx="0" cy="-66" rx="44" ry="67" fill="#ed8a8f" transform="rotate(144)"/><ellipse cx="0" cy="-66" rx="44" ry="67" fill="#ed8a8f" transform="rotate(216)"/><ellipse cx="0" cy="-66" rx="44" ry="67" fill="#ed8a8f" transform="rotate(288)"/><circle cx="0" cy="0" r="31" fill="#3e5946" /></g><line x1="399" y1="207" x2="399" y2="426" stroke="#3e5946" stroke-width="3" /><path d="M400 324q84-96 127-61-24 86-127 61Z" fill="#739e6a"/></g></g>
+  <path d="M54 706H746" stroke="#3e5946" stroke-opacity=".4"/>
+  <g fill="#3e5946" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="54" y="748" font-size="22" font-weight="500" letter-spacing=".3">Kevin MacLeod</text>
+    <text x="746" y="748" text-anchor="end" font-size="11" letter-spacing="2">LISTEN CLOSELY</text>
+  </g>
+</svg>

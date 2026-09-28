@@ -14,7 +14,8 @@
 <body>
   <a href="index.html">← 返回音乐旅程</a>
   <h1>素材与动效来源</h1>
-  <p>这是非官方概念设计，没有登录、交易、商业歌曲在线播放或真实个性化推荐。页面维护者表示已取得当前页面公开展示所需的第三方素材授权；这些授权不随公开仓库转授给访客。详情见 <a href="ASSET-RIGHTS.md">素材使用说明</a>。</p>
+  <p>这是非官方概念设计。当前公开版本包含 17 个章节。页面提供音乐人与曲目的站内介绍，部分曲目通过官方嵌入播放器试听。本站不设登录、交易或真实个性化推荐；第三方播放器可能有独立的账号与地区要求。</p>
+  <p>页面维护者此前表示已取得原有品牌、肖像及照片的公开展示授权；这不自动覆盖本轮新增封面或商业录音，也不随公开仓库转授给访客。3D 模型与历史音频分别遵循其原有 CC0、CC BY 4.0 许可。详情见 <a href="ASSET-RIGHTS.md">素材使用说明</a>。</p>
 
   <h2>品牌与内容</h2>
   <ul>
@@ -22,27 +23,48 @@
     <li><a href="https://p3.music.126.net/9z9CeujRSPOPm7Rq2DFw_g==/6674035581283071.jpg">官方应用图标</a>与<a href="https://s2.music.126.net/style/web2/img/frame/topbar.png">页头字标 sprite</a>：页面中的品牌标识。</li>
   </ul>
 
-  <h2>音乐人及专辑</h2>
-  <table><tr><th>音乐人官方资料</th><th>专辑官方页面</th></tr>
-    <tr><td><a href="https://music.163.com/artist?id=1007170">陈粒</a></td><td><a href="https://music.163.com/album?id=34780579">小梦大半</a></td></tr>
-    <tr><td><a href="https://music.163.com/artist?id=12138269">毛不易</a></td><td><a href="https://music.163.com/album?id=83823905">小王</a></td></tr>
-    <tr><td><a href="https://music.163.com/artist?id=1050282">房东的猫</a></td><td><a href="https://music.163.com/album?id=37989114">柔软</a></td></tr>
-    <tr><td><a href="https://music.163.com/artist?id=1058228">陈鸿宇</a></td><td><a href="https://music.163.com/album?id=3116882">浓烟下的诗歌电台</a></td></tr>
+  <h2>音乐人介绍与图片</h2>
+  <p>四位音乐人的介绍和代表作品在本站阅读，无需前往网易云音乐登录。介绍为本项目原创概述，作品信息参考下列公开资料；肖像及原有专辑封面的原始来源保留在素材清单中。</p>
+  <table><tr><th>音乐人</th><th>介绍与作品核对</th></tr>
+    <tr><td>陈粒</td><td><a href="https://music.apple.com/us/playlist/chen-li-essentials/pl.444a175c134e47ad87344f15fdd914ac?l=zh-Hans-CN">Apple Music 代表作</a></td></tr>
+    <tr><td>毛不易</td><td><a href="https://music.apple.com/cn/playlist/%E6%AF%9B%E4%B8%8D%E6%98%93%E4%BB%A3%E8%A1%A8%E4%BD%9C/pl.18bc0b408d8048f4a76e7b6da7c2f923">Apple Music 代表作</a></td></tr>
+    <tr><td>房东的猫</td><td><a href="https://music.apple.com/tw/playlist/%E6%88%BF%E6%9D%B1%E7%9A%84%E8%B2%93%E4%BB%A3%E8%A1%A8%E4%BD%9C/pl.7e88da44e7554de7940588aedf1f1272">Apple Music 代表作</a></td></tr>
+    <tr><td>陈鸿宇</td><td><a href="https://music.apple.com/us/playlist/chen-hong-yu-essentials/pl.cbdc13f356c24986b5890010d9a32935?l=zh-Hans-CN">Apple Music 代表作</a></td></tr>
   </table>
   <p>现场氛围图片来自<a href="https://www.thepaper.cn/newsDetail_forward_23894137">2023 青岛热爱全开音乐节报道</a>，不代表当前演出信息。完整的具体素材网址见 <a href="asset-sources.json">素材清单</a>。</p>
 
+  <h2>当前华语曲目与封面</h2>
+  <p>当前曲库展示 16 首华语流行、民谣与摇滚歌曲，并使用对应的专辑封面；仅保留情绪分类，不设“全部灵感”总览。歌名、歌手、专辑和封面原始网址见 <a href="music-catalog.js">曲目资料</a>，封面文件位于 <code>assets/covers/chinese/</code>。</p>
+  <p>已核对来源的曲目通过 Spotify 或 Bandcamp 官方 iframe 播放器在本站弹窗内试听，保留平台原有控件与标识，无可用来源的曲目仍显示待接入。已接入数量由曲库动态显示；试听时长及可用性由平台控制，可能受地区、网络和账号策略影响。本站不会把点击曲目直接改成跳转登录，也不会拿其他音乐冒充原曲。</p>
+  <p>实现依据：<a href="https://developer.spotify.com/documentation/embeds">Spotify Embeds 官方文档</a>、<a href="https://get.bandcamp.help/en/articles/15263071-how-do-i-create-a-bandcamp-embedded-player">Bandcamp 嵌入播放器说明</a>。本站未下载、剪辑或再分发这些商业录音，不提取平台音频直链。封面的展示许可不等于录音的传播或再分发许可；本轮新增封面在再次公开发布前仍需核对展示范围。</p>
+
+  <h2>历史音频署名</h2>
+  <p>上一预览版的 16 首 Kevin MacLeod 作品片段仍保留在仓库，但已经退出当前曲库。每首 32 秒，总大小约 8.21 MB；来源为 <a href="https://incompetech.com/music/royalty-free/music.html">Incompetech 官方曲库</a>，按 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 使用。文件经过截取、响度处理及淡入淡出。</p>
+  <p>录音创作与演奏署名：Kevin MacLeod (incompetech.com)。这些历史文件不属于当前华语歌手的商业录音，也不代表任何音乐人参与或认可本站。<a href="MUSIC-CREDITS.md">历史音乐署名表</a> 保留逐曲名称、来源、ISRC、截取区间及修改说明；原开放许可继续有效。</p>
+  <p>许可核对：<a href="https://incompetech.com/music/royalty-free/licenses/">Incompetech 许可页面</a>、<a href="https://incompetech.com/music/royalty-free/faq.html">官方 FAQ</a>。</p>
+
+  <h2>实时 3D 音乐器物</h2>
+  <table><tr><th>模型</th><th>作者与官方来源</th><th>许可</th></tr>
+    <tr><td>Headphones</td><td>nisu / <a href="https://opengameart.org/content/headphones">OpenGameArt</a></td><td>CC0</td></tr>
+    <tr><td>Cassette Player</td><td>Oday Abuzaeed / <a href="https://polyhaven.com/a/cassette_player">Poly Haven</a></td><td>CC0</td></tr>
+    <tr><td>Ukulele 01</td><td>Joseph Burgan / <a href="https://polyhaven.com/a/Ukulele_01">Poly Haven</a></td><td>CC0</td></tr>
+  </table>
+  <p>舞台实际加载上述三个模型，均从原始来源取得，打包为本地自包含 GLB，贴图最大 1024 像素、总大小约 2.44 MB；原始几何保留，耳机由 OBJ 与 PBR 贴图转换。黑胶使用本项目编写的几何。旧 BoomBox 模型及海报（Microsoft / <a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/BoomBox">Khronos glTF Sample Assets</a>，CC0）仅留档，不再加载。详见 <a href="assets/models/SOURCES.md">模型来源与转换记录</a>、<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 许可</a> 和 <a href="https://polyhaven.com/license">Poly Haven 许可说明</a>。</p>
+
   <h2>视觉与动效参考</h2>
   <table><tr><th>参考</th><th>本页的独立实现</th></tr>
-    <tr><td><a href="https://monomode.co.jp/10th/">Monomode 十周年页面</a></td><td>逐幕滚动节奏、明暗幕布、超大文字与漂浮形体；新增「此刻的节拍」「留下来的歌」「散场之后」三幕，并重排手机界面。</td></tr>
+    <tr><td><a href="https://xiaopu-ai.github.io/pinterest-world-of-ideas/">Pinterest World of Ideas</a> 与 <a href="https://xiaopu-ai.github.io/pinterest-concept-landing/">Pinterest Concept Landing</a></td><td>「私人漫游」「此刻的节拍」「留下来的歌」独立重建为 Three.js 全屏 3D 舞台：物件散开、主角聚焦、镜头推进、唱片移位，滚动可逆。不再使用重复的页面圆形遮罩转场。</td></tr>
+    <tr><td><a href="https://monomode.co.jp/10th/">Monomode 十周年页面</a></td><td>逐幕滚动节奏、超大文字与漂浮形体，以及「散场之后」的海报排版，并适配手机界面。</td></tr>
     <tr><td><a href="https://goodpatch.com/ja">Goodpatch</a></td><td>连续可逆的全屏圆形收束、编辑式双栏、粘性分类、游走封面、轮廓跑字与径向色场。动效逻辑独立编写。</td></tr>
     <tr><td><a href="https://github.com/vikod3/orange-horse-studio">Orange Horse Studio</a></td><td>字符声场、波纹扰动、堆叠卡片的交互方向。</td></tr>
     <tr><td>CARGOX 与双章节提示词</td><td>大标题、路径动画、圆形 CTA 与入场淡入的设计方向。</td></tr>
   </table>
-  <p>参考网站的代码、图片、品牌形象均未复制进本项目。当前版本为图片和实时动效，正式视频素材到位后再接入分段视频。</p>
+  <p>参考网站的应用代码、图片、品牌形象和模型文件均未复制进本项目。本轮仅重建上述三幕并调整曲目内容，保留原有开场与其他页面版式。当前版本使用图片与实时 3D 动效，尚未接入分段视频。动效默认开启，不提供页面开关，同时尊重系统“减少动态效果”设置。</p>
+  <p>曲目和音乐人介绍均在本站阅读，官方试听在本站弹窗内打开。主页中网易云音乐的外部入口保留明确标注的官网与官方下载；官方播放器内的品牌链接及操作由所属平台提供。</p>
 
   <h2>程序与原创视觉</h2>
-  <p><a href="https://github.com/juliangarnier/anime">Anime.js 4.5.0</a> 按 MIT License 使用；查看<a href="vendor/anime-LICENSE.md">本地许可证</a>。字符声场由 Canvas 2D 实现，其他布局和动效为本项目编写。</p>
-  <p>红色唱片世界、黑胶唱片、烟云过渡与声场背景为本概念页制作或生成的视觉素材，不是实体商品照片。</p>
-  <small>资料核对：2026-09-25。第三方图片及官方链接可能随原站更新。</small>
+  <p><a href="https://github.com/juliangarnier/anime">Anime.js 4.5.0</a> 与 <a href="https://github.com/mrdoob/three.js">Three.js</a>（含 GLTFLoader、RoomEnvironment 等附加模块）按 MIT License 使用：<a href="vendor/anime-LICENSE.md">Anime.js 本地许可证</a>、<a href="vendor/three/LICENSE">Three.js 本地许可证</a>。舞台编排、布局及其他动效由本项目编写。</p>
+  <p>红色唱片世界、黑胶唱片、烟云过渡与声场背景为本概念页制作或生成的视觉素材，不是实体商品照片。上一预览版的 16 张原创 SVG 概念封面仍保留在仓库，但已退出当前曲库；当前华语曲目使用对应的商业专辑封面，其权利仍归原权利人。</p>
+  <small>资料核对：2026-09-27。版本发布：2026-09-28。第三方图片及官方链接可能随原站更新。</small>
 </body>
 </html>

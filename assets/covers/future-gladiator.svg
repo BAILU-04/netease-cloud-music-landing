@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+  <title id="title">FUTURE GLADIATOR — Kevin MacLeod</title>
+  <desc id="desc">Original abstract geometric cover in #d4e5e3 and #5592aa.</desc>
+  <defs><clipPath id="art"><rect x="52" y="266" width="696" height="408"/></clipPath></defs>
+  <rect width="800" height="800" fill="#d4e5e3"/>
+  <g fill="#22333a" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="54" y="55" font-size="13" font-weight="500" letter-spacing="3">FORWARD MOTION</text>
+    <text x="746" y="55" text-anchor="end" font-size="14" letter-spacing="2">16 / 16</text>
+    <text x="49" y="143" font-size="64" font-weight="600" letter-spacing="-3">FUTURE</text><text x="49" y="210" font-size="64" font-weight="600" letter-spacing="-3">GLADIATOR</text>
+  </g>
+  <g clip-path="url(#art)"><g transform="translate(0 257)"><path d="M81 398 400 24 720 398H567L400 201 235 398Z" fill="#22333a"/><path d="m267 398 133-157 132 157Z" fill="#5592aa"/><path d="m400 65 40 49-288 284h-31Z" fill="#d4e5e3"/><line x1="481" y1="48" x2="726" y2="48" stroke="#5592aa" stroke-width="3" /><line x1="492" y1="67" x2="726" y2="67" stroke="#5592aa" stroke-width="1" /><line x1="503" y1="86" x2="726" y2="86" stroke="#5592aa" stroke-width="3" /><line x1="514" y1="105" x2="726" y2="105" stroke="#5592aa" stroke-width="1" /><line x1="525" y1="124" x2="726" y2="124" stroke="#5592aa" stroke-width="3" /><line x1="536" y1="143" x2="726" y2="143" stroke="#5592aa" stroke-width="1" /><line x1="547" y1="162" x2="726" y2="162" stroke="#5592aa" stroke-width="3" /><line x1="558" y1="181" x2="726" y2="181" stroke="#5592aa" stroke-width="1" /><line x1="569" y1="200" x2="726" y2="200" stroke="#5592aa" stroke-width="3" /><circle cx="675" cy="359" r="24" fill="#d3b456" /></g></g>
+  <path d="M54 706H746" stroke="#22333a" stroke-opacity=".4"/>
+  <g fill="#22333a" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="54" y="748" font-size="22" font-weight="500" letter-spacing=".3">Kevin MacLeod</text>
+    <text x="746" y="748" text-anchor="end" font-size="11" letter-spacing="2">LISTEN CLOSELY</text>
+  </g>
+</svg>

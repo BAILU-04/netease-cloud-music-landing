@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+  <title id="title">BOSSA ANTIGUA — Kevin MacLeod</title>
+  <desc id="desc">Original abstract geometric cover in #eee7d4 and #c49a44.</desc>
+  <defs><clipPath id="art"><rect x="52" y="266" width="696" height="408"/></clipPath></defs>
+  <rect width="800" height="800" fill="#eee7d4"/>
+  <g fill="#234d3b" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="54" y="55" font-size="13" font-weight="500" letter-spacing="3">SUNROOM SESSION</text>
+    <text x="746" y="55" text-anchor="end" font-size="14" letter-spacing="2">05 / 16</text>
+    <text x="49" y="143" font-size="64" font-weight="600" letter-spacing="-3">BOSSA</text><text x="49" y="210" font-size="64" font-weight="600" letter-spacing="-3">ANTIGUA</text>
+  </g>
+  <g clip-path="url(#art)"><g transform="translate(0 257)"><path d="M81 398V165a150 150 0 0 1 300 0v233Z" fill="#234d3b"/><path d="M111 398V170a120 120 0 0 1 240 0v228" fill="none" stroke="#eee7d4" stroke-width="1.5"/><path d="M126 398V170a105 105 0 0 1 210 0v228" fill="none" stroke="#eee7d4" stroke-width="1.5"/><path d="M141 398V170a90 90 0 0 1 180 0v228" fill="none" stroke="#eee7d4" stroke-width="1.5"/><path d="M156 398V170a75 75 0 0 1 150 0v228" fill="none" stroke="#eee7d4" stroke-width="1.5"/><path d="M171 398V170a60 60 0 0 1 120 0v228" fill="none" stroke="#eee7d4" stroke-width="1.5"/><path d="M186 398V170a45 45 0 0 1 90 0v228" fill="none" stroke="#eee7d4" stroke-width="1.5"/><path d="M201 398V170a30 30 0 0 1 60 0v228" fill="none" stroke="#eee7d4" stroke-width="1.5"/><path d="M431 398V244a145 145 0 0 1 290 0v154Z" fill="#c49a44"/><circle cx="577" cy="178" r="67" fill="#eee7d4" /><line x1="577" y1="249" x2="577" y2="398" stroke="#eee7d4" stroke-width="3" /></g></g>
+  <path d="M54 706H746" stroke="#234d3b" stroke-opacity=".4"/>
+  <g fill="#234d3b" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="54" y="748" font-size="22" font-weight="500" letter-spacing=".3">Kevin MacLeod</text>
+    <text x="746" y="748" text-anchor="end" font-size="11" letter-spacing="2">LISTEN CLOSELY</text>
+  </g>
+</svg>

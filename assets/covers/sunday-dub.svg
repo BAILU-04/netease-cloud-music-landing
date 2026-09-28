@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+  <title id="title">SUNDAY DUB — Kevin MacLeod</title>
+  <desc id="desc">Original abstract geometric cover in #9479b3 and #eace82.</desc>
+  <defs><clipPath id="art"><rect x="52" y="266" width="696" height="408"/></clipPath></defs>
+  <rect width="800" height="800" fill="#9479b3"/>
+  <g fill="#292c38" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="54" y="55" font-size="13" font-weight="500" letter-spacing="3">LOW END WEEKEND</text>
+    <text x="746" y="55" text-anchor="end" font-size="14" letter-spacing="2">13 / 16</text>
+    <text x="49" y="143" font-size="64" font-weight="600" letter-spacing="-3">SUNDAY DUB</text>
+  </g>
+  <g clip-path="url(#art)"><g transform="translate(0 257)"><rect x="94" y="25" width="233" height="388" rx="4" fill="#292c38" transform="rotate(-5 210 218)"/><rect x="398" y="34" width="304" height="378" rx="4" fill="#eace82" transform="rotate(6 550 218)"/><circle cx="202" cy="123" r="58" fill="#9479b3" /><circle cx="216" cy="293" r="87" fill="#eace82" /><circle cx="216" cy="293" r="26" fill="#292c38" /><circle cx="551" cy="230" r="131" fill="none" stroke="#292c38" stroke-width="4"/><circle cx="551" cy="230" r="115" fill="none" stroke="#292c38" stroke-width="4"/><circle cx="551" cy="230" r="99" fill="none" stroke="#292c38" stroke-width="4"/><circle cx="551" cy="230" r="83" fill="none" stroke="#292c38" stroke-width="4"/><circle cx="551" cy="230" r="67" fill="none" stroke="#292c38" stroke-width="4"/><circle cx="551" cy="230" r="51" fill="none" stroke="#292c38" stroke-width="4"/><circle cx="551" cy="230" r="35" fill="none" stroke="#292c38" stroke-width="4"/></g></g>
+  <path d="M54 706H746" stroke="#292c38" stroke-opacity=".4"/>
+  <g fill="#292c38" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="54" y="748" font-size="22" font-weight="500" letter-spacing=".3">Kevin MacLeod</text>
+    <text x="746" y="748" text-anchor="end" font-size="11" letter-spacing="2">LISTEN CLOSELY</text>
+  </g>
+</svg>

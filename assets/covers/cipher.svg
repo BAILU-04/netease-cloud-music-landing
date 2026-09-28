@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+  <title id="title">CIPHER — Kevin MacLeod</title>
+  <desc id="desc">Original abstract geometric cover in #1c1e2f and #ccadff.</desc>
+  <defs><clipPath id="art"><rect x="52" y="266" width="696" height="408"/></clipPath></defs>
+  <rect width="800" height="800" fill="#1c1e2f"/>
+  <g fill="#ede8da" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="54" y="55" font-size="13" font-weight="500" letter-spacing="3">AFTER HOURS</text>
+    <text x="746" y="55" text-anchor="end" font-size="14" letter-spacing="2">01 / 16</text>
+    <text x="49" y="143" font-size="64" font-weight="600" letter-spacing="-3">CIPHER</text>
+  </g>
+  <g clip-path="url(#art)"><g transform="translate(0 257)"><line x1="114" y1="30" x2="114" y2="398" stroke="#555367" stroke-width="1" /><line x1="171" y1="30" x2="171" y2="398" stroke="#555367" stroke-width="1" /><line x1="228" y1="30" x2="228" y2="398" stroke="#555367" stroke-width="1" /><line x1="285" y1="30" x2="285" y2="398" stroke="#555367" stroke-width="1" /><line x1="342" y1="30" x2="342" y2="398" stroke="#555367" stroke-width="1" /><line x1="399" y1="30" x2="399" y2="398" stroke="#555367" stroke-width="1" /><line x1="456" y1="30" x2="456" y2="398" stroke="#555367" stroke-width="1" /><line x1="513" y1="30" x2="513" y2="398" stroke="#555367" stroke-width="1" /><line x1="570" y1="30" x2="570" y2="398" stroke="#555367" stroke-width="1" /><line x1="627" y1="30" x2="627" y2="398" stroke="#555367" stroke-width="1" /><line x1="684" y1="30" x2="684" y2="398" stroke="#555367" stroke-width="1" /><line x1="114" y1="40" x2="686" y2="40" stroke="#555367" stroke-width="1" /><line x1="114" y1="98" x2="686" y2="98" stroke="#555367" stroke-width="1" /><line x1="114" y1="156" x2="686" y2="156" stroke="#555367" stroke-width="1" /><line x1="114" y1="214" x2="686" y2="214" stroke="#555367" stroke-width="1" /><line x1="114" y1="272" x2="686" y2="272" stroke="#555367" stroke-width="1" /><line x1="114" y1="330" x2="686" y2="330" stroke="#555367" stroke-width="1" /><line x1="114" y1="388" x2="686" y2="388" stroke="#555367" stroke-width="1" /><circle cx="400" cy="217" r="158" fill="#ccadff" /><circle cx="400" cy="217" r="94" fill="#1c1e2f" /><circle cx="537" cy="97" r="62" fill="#fc8a52" /><path d="M149 346 608 67" stroke="#e8f36d" stroke-width="15"/><path d="m550 67 58 0 0 58" fill="none" stroke="#e8f36d" stroke-width="15"/></g></g>
+  <path d="M54 706H746" stroke="#ede8da" stroke-opacity=".4"/>
+  <g fill="#ede8da" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="54" y="748" font-size="22" font-weight="500" letter-spacing=".3">Kevin MacLeod</text>
+    <text x="746" y="748" text-anchor="end" font-size="11" letter-spacing="2">LISTEN CLOSELY</text>
+  </g>
+</svg>

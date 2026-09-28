@@ -1,6 +1,6 @@
 @charset "UTF-8";
 @import url('goodpatch.css');
-@import url('experience.css');
+@import url('experience.css?v=2');
 body>.site-header{background:#0b0b0bed;backdrop-filter:blur(14px)}
 .connection-layout>div>h2{font-size:clamp(40px,4.4vw,76px)}
 .moment-layout>div>h2{font-size:clamp(38px,3.8vw,66px)}

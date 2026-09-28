@@ -3,6 +3,10 @@
 html .hero-art{object-position:center center;animation:none}
 html .orb-shade{animation:record-light 7s ease-in-out infinite alternate}
 html .orb-caption{left:var(--record-cx,50%);top:calc(var(--record-cy,50%) + var(--record-radius,145px) + 8px)}
+/* Bring the two discovery columns into a centered desktop reading area. */
+@media (min-width:801px){
+  html .opening-stage>.discovery{padding-inline:max(9vw,calc((100% - 1440px)/2))}
+}
 @keyframes record-light{from{opacity:.82}to{opacity:1}}
 html .scene-top{position:absolute;top:108px;left:4.5vw;right:4.5vw;z-index:5;display:flex;justify-content:space-between;gap:24px;border-top:1px solid currentColor;padding-top:15px;font:12px/1.5 ui-monospace,monospace;letter-spacing:1px;text-transform:uppercase}
 html .scene-next{position:absolute;right:4.5vw;bottom:33px;z-index:6;display:flex;gap:14px;align-items:center;font-size:13px}
@@ -72,7 +76,7 @@ html .encore-bottom a:hover{color:#e72b36;letter-spacing:.03em}
   html body>.site-header{height:66px;min-width:0;padding:7px 15px;border-bottom:1px solid #ffffff30}
   html .official-wordmark{width:157px;height:48px;gap:3px;transform:none}
   html .brand-symbol{width:30px;height:30px}
-  html .brand-name{width:122px;height:48px;background-position:-40px -10px;scale:.88;transform-origin:left center}
+  html .brand-name{width:135px;height:48px;flex-shrink:0;background-position:-40px -10px;scale:.88;transform-origin:left center}
   html .header-actions{gap:7px}
   html .motion-toggle{font-size:11px;white-space:nowrap}
   html .menu-button{padding:9px 12px;font-size:12px;gap:5px}

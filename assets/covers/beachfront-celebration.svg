@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+  <title id="title">BEACHFRONT CELEBRATION — Kevin MacLeod</title>
+  <desc id="desc">Original abstract geometric cover in #ee9073 and #f8d886.</desc>
+  <defs><clipPath id="art"><rect x="52" y="266" width="696" height="408"/></clipPath></defs>
+  <rect width="800" height="800" fill="#ee9073"/>
+  <g fill="#194d65" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="54" y="55" font-size="13" font-weight="500" letter-spacing="3">COAST TO COAST</text>
+    <text x="746" y="55" text-anchor="end" font-size="14" letter-spacing="2">15 / 16</text>
+    <text x="49" y="143" font-size="56" font-weight="600" letter-spacing="-3">BEACHFRONT</text><text x="49" y="210" font-size="56" font-weight="600" letter-spacing="-3">CELEBRATION</text>
+  </g>
+  <g clip-path="url(#art)"><g transform="translate(0 257)"><circle cx="228" cy="138" r="112" fill="#f8d886" /><path d="M67 261q109-78 218 0t218 0 230 0v171H67Z" fill="#194d65"/><path d="M67 290q109-78 218 0t218 0 230 0" fill="none" stroke="#9dc7c7" stroke-width="3"/><path d="M67 315q109-78 218 0t218 0 230 0" fill="none" stroke="#9dc7c7" stroke-width="3"/><path d="M67 340q109-78 218 0t218 0 230 0" fill="none" stroke="#9dc7c7" stroke-width="3"/><path d="M67 365q109-78 218 0t218 0 230 0" fill="none" stroke="#9dc7c7" stroke-width="3"/><path d="M67 390q109-78 218 0t218 0 230 0" fill="none" stroke="#9dc7c7" stroke-width="3"/><path d="M556 237 548 30q100 38 143 137-98 19-135 70Z" fill="#326b58"/><path d="M550 175 400 103q66-48 148-73Z" fill="#326b58"/></g></g>
+  <path d="M54 706H746" stroke="#194d65" stroke-opacity=".4"/>
+  <g fill="#194d65" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="54" y="748" font-size="22" font-weight="500" letter-spacing=".3">Kevin MacLeod</text>
+    <text x="746" y="748" text-anchor="end" font-size="11" letter-spacing="2">LISTEN CLOSELY</text>
+  </g>
+</svg>
