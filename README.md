@@ -1,37 +1,104 @@
-# 网易云音乐 · 沉浸式概念落地页
+# 网易云音乐沉浸式概念站 · Three.js 3D 滚动体验
 
-[在线访问](https://bailu-04.github.io/netease-cloud-music-landing/)
+一个网易云音乐非官方概念站，用连续滚动和实时 3D 器物，串起 17 个探索歌曲与音乐人的章节。
 
-2026-09-28 发布版本：保留已确认的页面、3D 模型动效与 16 首歌曲的官方嵌入试听方式，不包含已撤回的两首开放原创音频实验。
+[![红色唱片开场，Music to feel.，点击进入在线体验](docs/media/opening.jpg)](https://bailu-04.github.io/netease-cloud-music-landing/)
 
-非官方概念作品，适配电脑与手机。这个公开仓库主要用于 GitHub Pages 网页展示；公开可查看不等于授予复制、改编或再分发许可。
+## [▶ 立即在线体验](https://bailu-04.github.io/netease-cloud-music-landing/)
 
-网站由 17 个章节组成。原有开场及后续其他页面版式保留。本轮只重建「私人漫游」「此刻的节拍」「留下来的歌」区域，并调整歌曲内容：三幕共用一个 Three.js 实时 3D 全屏舞台，滚动连续驱动物件散开、主角聚焦、镜头推进与唱片移位，支持反向滑动，不再用重复的页面圆形遮罩转场。后续可自由浏览分类曲目、音乐人、现场、黑胶与日常时刻。
+- **跟着滚动进入音乐世界**　全屏画面收拢为唱片，内容随进度展开；向上滚动，也能沿原路径回到开场。
+- **走近会转动的 3D 器物**　耳机、磁带机与尤克里里在同一个舞台中旋转、浮动，滚动推动耳机聚焦和黑胶入场，鼠标移动带来轻微视差。
+- **从封面继续探索**　16 首华语歌曲、4 个分类和 4 位音乐人的站内介绍，配合唱片切换、封面交互与官方嵌入试听入口。
 
-交互包含鼠标视差、游走封面、跑马大字、径向色场、卡片入场、情绪分类、曲目与音乐人站内详情、黑胶旋转、时段预览和章节导航。页面动效默认开启，已移除页面及唱片的动效开关，同时尊重系统“减少动态效果”（`prefers-reduced-motion`）设置。歌曲区仅保留分类，不再提供“全部灵感”总览。
+桌面优先，支持手机浏览。第一次打开可以缓慢向下滚动，也可以用右上角「目录」直接选择章节。
 
-当前曲库为 16 首华语流行、民谣与摇滚歌曲，配有对应的本地专辑封面。曲目名称、歌手、专辑及原始来源记录在 [music-catalog.js](music-catalog.js)。已核对来源的曲目通过 **Spotify 或 Bandcamp 官方嵌入播放器**在本站弹窗内试听，保留平台控件和品牌标识；具体已接入数量由曲库动态显示，无可用来源的曲目仍显示待接入。本站未下载、剪辑或重新分发这些商业录音，也不以其他音乐冒充原曲。
+## 真实运行画面
 
-官方播放器的试听时长与可用性由对应平台控制，可能受地区、网络及账号策略影响，不保证所有访客都能播放完整歌曲。平台可能在其控件内显示登录或外链入口，本站不会把点击歌曲直接改成外站跳转。封面的展示授权不等于录音的传播或再分发授权。实现依据为 [Spotify Embeds 文档](https://developer.spotify.com/documentation/embeds) 与 [Bandcamp 嵌入播放器说明](https://get.bandcamp.help/en/articles/15263071-how-do-i-create-a-bandcamp-embedded-player)。
+以下截图与短动图均录自[在线网站](https://bailu-04.github.io/netease-cloud-music-landing/)，没有用设计稿替代页面，也没有合成模型动画。动图经过缩小和抽帧，实际交互请打开网站体验。
 
-播放器仍保留原生 `src` 音频支持；只有取得适用于本站的音频文件及相应授权时才可填入。`MusicCatalog.canListen(track)` 判断是否具有站内试听入口，`hasAudio(track)` 判断是否配置直接音频，`getEmbed(track)` 返回官方嵌入配置。直接音频与官方嵌入不是同一种分发方式。
+### 开场与反向滚动
 
-上一预览版的 Kevin MacLeod 片段与原创 SVG 封面仍保留在仓库中，但已退出当前曲库，不作为华语歌曲的替代音频。[MUSIC-CREDITS.md](MUSIC-CREDITS.md) 记录当前官方嵌入方式及这批历史音频的署名，原有 CC BY 4.0 许可继续有效。
+红色主视觉收拢为圆形唱片，进入双栏内容；反向滚动可以退回原来的画面。
 
-3D 舞台使用 nisu / OpenGameArt 的头戴耳机，以及 Poly Haven 的磁带机、尤克里里三个 CC0 模型，搭配本项目编写的黑胶几何。实际加载的模型自包含、贴图最大 1024 像素，合计约 2.44 MB；旧 BoomBox 模型与海报仅留档，不再加载。来源与转换记录见 [模型来源](assets/models/SOURCES.md)。
+![开场滚动实录，展示全屏画面收拢为唱片并反向返回](docs/media/opening-scroll.gif)
 
-目前是图片与实时动效版本，尚未接入分段视频。布局与动效参考 [Goodpatch](https://goodpatch.com/ja)、[Monomode 周年页](https://monomode.co.jp/10th/)、[Pinterest World of Ideas](https://xiaopu-ai.github.io/pinterest-world-of-ideas/) 和 [Pinterest Concept Landing](https://xiaopu-ai.github.io/pinterest-concept-landing/)，未复用其代码或素材。
+### 三幕共用的 3D 舞台
 
-## 本地预览
+[私人漫游](https://bailu-04.github.io/netease-cloud-music-landing/#roaming)中的物件持续转动，滚动后依次进入[耳机特写](https://bailu-04.github.io/netease-cloud-music-landing/#pulse)和[黑胶唱片](https://bailu-04.github.io/netease-cloud-music-landing/#echo)。
 
-无需安装依赖。在仓库目录运行：
+![真实 Three.js 舞台，耳机、磁带机、尤克里里与黑胶同场出现](docs/media/stage-3d.jpg)
+
+![三幕连续滚动实录，从器物群到耳机聚焦、黑胶入场，再反向返回](docs/media/stage-scroll.gif)
+
+### 分类浏览音乐
+
+在[今日灵感](https://bailu-04.github.io/netease-cloud-music-landing/#daily)切换民谣、流行、通勤与现场分类，点击封面查看歌曲信息。还可以进入[音乐人画廊](https://bailu-04.github.io/netease-cloud-music-landing/#artists)，阅读音乐人的介绍。
+
+![音乐浏览实拍，分类导航、歌曲封面与试听入口](docs/media/music-browser.jpg)
+
+试听通过 Spotify 或 Bandcamp 官方播放器在站内弹窗中提供，需要再点击平台播放器的播放按钮。时长与可用性由平台决定，可能受地区、网络和账号策略影响；不保证完整播放，也不提供商业歌曲的离线音频。
+
+## 电脑与手机
+
+桌面可用鼠标视差、滚轮和章节导航。手机使用窄屏布局与触摸滚动，唱片封面支持横向滑动切换；鼠标专属效果和开场 WebGL 图像扰动在手机上简化。系统启用「减少动态效果」时，页面会降低动效，3D 章节回退为静态内容。
+
+2026-10-13 在 Chromium 的 1440 × 900 桌面视口和 390 × 844 手机模拟视口检查了页面，验证手机目录、3D 舞台和唱片横向切换。手机模拟测试不等同于所有手机真机兼容性保证。
+
+<details>
+<summary>查看手机 3D 舞台截图</summary>
+
+<img src="docs/media/mobile-stage.jpg" width="300" alt="390 像素宽手机模拟视口中的音乐器物舞台，文案与模型纵向排列">
+
+</details>
+
+## 技术实现
+
+原生 HTML、CSS 与 JavaScript 静态站点，无需构建。当前使用图片与实时动画，未接入分段背景视频。
+
+| 部分 | 实现与入口 |
+| --- | --- |
+| 3D 场景 | Three.js r180、GLTFLoader、环境光照与程序生成的黑胶几何，见 [music-objects.js](music-objects.js) |
+| 连续滚动 | 固定舞台与共享滚动进度驱动三幕，相机和模型姿态平滑插值，见 [scene-scroll.js](scene-scroll.js) |
+| 开场与页面动画 | 原生 WebGL / Canvas、CSS、Web Animations API 与 Anime.js 4.5.0，见 [motion.js](motion.js)、[app.js](app.js) |
+| 音乐与人物 | 本地曲目数据、分类筛选、站内弹窗，见 [music-catalog.js](music-catalog.js)、[listening.js](listening.js)、[artist-stories.js](artist-stories.js) |
+| 加载与降级 | 模型打包为自包含 GLB，三个运行时模型合计约 2.44 MB；限制渲染像素比，离开可视区域时停止绘制，支持 WebGL 不可用时的图片回退 |
+| 部署 | 相对资源路径与 GitHub Pages，无需后端；官方试听需联网访问所属平台 |
+
+播放器保留直接音频 `src` 接口，但当前华语曲库使用官方嵌入。`MusicCatalog.canListen(track)` 判断是否有试听入口，`hasAudio(track)` 判断直接音频配置，`getEmbed(track)` 返回嵌入配置。只有取得适用于本站的音频文件及相应授权后，才可接入直接音频。
+
+### 本地运行
+
+在仓库目录启动静态服务器即可，不需要安装前端依赖。
 
 ```sh
 python3 -m http.server 4173
 ```
 
-然后打开 `http://127.0.0.1:4173/`。主页是 `index.html`，本地资源使用相对路径，由 GitHub Pages 托管。官方试听播放器需要联网访问其所属平台，不是随仓库附带的离线音频。
+打开 <http://127.0.0.1:4173/>。直接双击 HTML 文件可能导致模型或 ES 模块无法加载，请通过 HTTP 访问。
 
-## 权利与来源
+## 非官方声明、素材与权利
 
-这不是网易云音乐官方项目。品牌标识、艺人肖像、商业专辑封面及现场照片不对外提供复用授权；请参阅 [素材说明](ASSET-RIGHTS.md) 和 [页面来源清单](credits.html)。历史 Kevin MacLeod 音频保留其 [CC BY 4.0 许可](https://creativecommons.org/licenses/by/4.0/)，不受上述图片素材限制影响。Anime.js 与 Three.js 分别按其 [Anime.js MIT 许可证](vendor/anime-LICENSE.md) 和 [Three.js MIT 许可证](vendor/three/LICENSE) 使用；三个外部 3D 模型按各自 CC0 许可使用。
+本项目是非官方概念展示，与网易云音乐、音乐人及试听平台没有官方合作或代言关系。仓库公开用于网页展示和查看，**不等于授予代码、文字、图片或商标的复制、改编、再分发许可**。本仓库没有将整站或第三方素材统一授权为 MIT。
+
+- **品牌与图片**　网易云标识、艺人肖像、商业专辑封面和现场照片的权利属于各自权利人，不向访客转授复用权。维护者此前表示取得的原有页面展示授权，不能自动扩展为新增封面或商业录音的授权；新增素材的展示范围仍需分别核对。原创及生成视觉也未另授通用再使用许可。
+- **商业录音**　本站未下载、剪辑、缓存或重新分发当前华语曲目的商业录音，也不提取平台播放器的音频直链、不移除平台限制、不用其他音乐冒充原曲。封面展示许可不等于录音传播或再分发授权。官方控件与平台标识保留，嵌入本身不转授录音版权。
+- **3D 模型**　耳机来自 nisu / OpenGameArt，磁带机来自 Oday Abuzaeed / Poly Haven，尤克里里来自 Joseph Burgan / Poly Haven，分别按其 CC0 许可使用。黑胶几何由本项目编写。作者、下载地址与转换记录见[模型来源](assets/models/SOURCES.md)。
+- **程序库与历史音频**　Anime.js 与 Three.js 各自遵循原有 MIT 许可证。仓库保留的 Kevin MacLeod 历史音频遵循 CC BY 4.0，已退出当前华语曲库，其署名、修改说明与许可仍然有效，不受上述图片素材限制影响。
+- **README 展示媒体**　截图和动图记录本网站的实际运行效果，包含的第三方标识、封面等仍受原有权利约束。录屏不会为其中素材增加复用许可。
+
+### 来源与文档导航
+
+| 要查的内容 | 文档 |
+| --- | --- |
+| 素材权利与展示范围 | [ASSET-RIGHTS.md](ASSET-RIGHTS.md) |
+| 原始图片来源 | [asset-sources.json](asset-sources.json) |
+| 曲目、封面与逐曲播放来源 | [music-catalog.js](music-catalog.js) |
+| 音乐来源与历史音频完整署名 | [MUSIC-CREDITS.md](MUSIC-CREDITS.md) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| 模型作者、许可与转换记录 | [assets/models/SOURCES.md](assets/models/SOURCES.md) |
+| 第三方程序库许可 | [Anime.js MIT](vendor/anime-LICENSE.md) · [Three.js MIT](vendor/three/LICENSE) |
+| 官方嵌入方式 | [Spotify Embeds](https://developer.spotify.com/documentation/embeds) · [Bandcamp 播放器说明](https://get.bandcamp.help/en/articles/15263071-how-do-i-create-a-bandcamp-embedded-player) |
+| 页面素材与参考效果对应 | [在线来源清单](https://bailu-04.github.io/netease-cloud-music-landing/credits.html) · [清单源码](credits.html) |
+| 展示媒体的录制方式 | [截图与录屏记录](docs/media/README.md) |
+| 迭代、撤回实验与早期设计资料 | [版本记录](CHANGELOG.md) |
+
+视觉与动效参考 [Goodpatch](https://goodpatch.com/ja)、[Monomode 周年页](https://monomode.co.jp/10th/)、[Pinterest World of Ideas](https://xiaopu-ai.github.io/pinterest-world-of-ideas/) 和 [Pinterest Concept Landing](https://xiaopu-ai.github.io/pinterest-concept-landing/)。相关交互独立实现，未复用参考网站的代码或素材。
