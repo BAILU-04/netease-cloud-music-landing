@@ -1,6 +1,6 @@
 # 展示媒体录制记录
 
-本目录文件于 2026-10-13 从[公开网站](https://bailu-04.github.io/netease-cloud-music-landing/)实际运行画面截取，网站对应版本为 [e2105a0](https://github.com/BAILU-04/netease-cloud-music-landing/commit/e2105a09cc2c3cc7b316057842de0d0038872f20)。未使用设计稿、生成截图或合成模型动画。
+本目录文件于 2026-10-13 从[公开网站](https://bailu-04.github.io/netease-cloud-music-landing/)实际运行画面截取，网站对应版本为 [997b507](https://github.com/BAILU-04/netease-cloud-music-landing/commit/997b50703abf668e9f0268bbde148353ffa9239d)。未使用设计稿、生成截图或合成模型动画。
 
 | 文件 | 画面 | 尺寸 | 时长 |
 | --- | --- | --- | --- |

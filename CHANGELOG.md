@@ -10,7 +10,7 @@
 
 ## 2026-09-28 · 实时 3D 与官方嵌入试听版本
 
-对应提交 [e2105a0](https://github.com/BAILU-04/netease-cloud-music-landing/commit/e2105a09cc2c3cc7b316057842de0d0038872f20)。
+对应提交 [997b507](https://github.com/BAILU-04/netease-cloud-music-landing/commit/997b50703abf668e9f0268bbde148353ffa9239d)。
 
 - 保留 17 个章节的开场及其他版式，重建「私人漫游」「此刻的节拍」「留下来的歌」。三幕共用 Three.js 全屏舞台，滚动驱动物件散开、主角聚焦、镜头推进与唱片移位，支持反向滚动，替换这三幕重复的圆形遮罩转场。
 - 曲库调整为 16 首华语歌曲的资料与对应封面。已核对来源的曲目接入 Spotify 或 Bandcamp 官方嵌入播放器，其余显示待接入。加入曲目与音乐人的站内介绍，歌曲区保留分类，移除「全部灵感」总览。
@@ -21,9 +21,9 @@
 
 ## 2026-09-25 · 章节扩展与交互调整
 
-- 初次提交 14 章节桌面概念页，随后整理 GitHub Pages 的公开说明。对应 [49358bf](https://github.com/BAILU-04/netease-cloud-music-landing/commit/49358bfccf49cf6f814120cd9f2f9b72d99cc886) 与 [a22ca4f](https://github.com/BAILU-04/netease-cloud-music-landing/commit/a22ca4f2f85164a3aeb819a3cbf5df7f17f3d359)。
-- 加入参考 Monomode 滚动节奏的场景与响应式布局，章节由 14 个扩展到 17 个。Git 历史保留了[首次加入](https://github.com/BAILU-04/netease-cloud-music-landing/commit/0ffaf5d6531c9babed0f0cce7f6a38c6f57f5a3c)、[撤回](https://github.com/BAILU-04/netease-cloud-music-landing/commit/f59b64a5336c9aa787a0cb49882b8f1fe22c6b87)和[再次加入](https://github.com/BAILU-04/netease-cloud-music-landing/commit/4d6daf8cc0c9d6da1127815c9e80351990346ce2)的记录。
-- 调整连续可逆的开场滚动，加入参考 Goodpatch 的游走封面、跑马文字与径向色场等交互，随后优化手机动效与触控。对应 [b98f862](https://github.com/BAILU-04/netease-cloud-music-landing/commit/b98f8629ee50c491aa2edde26a8fe2530bfac9da) 与 [c141fc0](https://github.com/BAILU-04/netease-cloud-music-landing/commit/c141fc0bb947768db1157283e840d32744a1de9f)。这两个节点的 README 将其标为尚未发布的本地修改版。
+- 初次提交 14 章节桌面概念页，随后整理 GitHub Pages 的公开说明。对应 [0bf7d36](https://github.com/BAILU-04/netease-cloud-music-landing/commit/0bf7d36e60b5f14d47e7b5273ef3c25fa31b3c4d) 与 [d4d0684](https://github.com/BAILU-04/netease-cloud-music-landing/commit/d4d06841dd349e1d69eb37f5a5f54b2fc56932bc)。
+- 加入参考 Monomode 滚动节奏的场景与响应式布局，章节由 14 个扩展到 17 个。Git 历史保留了[首次加入](https://github.com/BAILU-04/netease-cloud-music-landing/commit/8c9749e6609692be1f8df7674e15f80242d4e82c)、[撤回](https://github.com/BAILU-04/netease-cloud-music-landing/commit/bc8208a87c589fb00a9c17c824f71a3202a8305c)和[再次加入](https://github.com/BAILU-04/netease-cloud-music-landing/commit/9e873441a36351593adf6a7295251e9940a80dae)的记录。
+- 调整连续可逆的开场滚动，加入参考 Goodpatch 的游走封面、跑马文字与径向色场等交互，随后优化手机动效与触控。对应 [7915407](https://github.com/BAILU-04/netease-cloud-music-landing/commit/7915407797483bcc7839d274b7a95aaf23a1c601) 与 [3c1d260](https://github.com/BAILU-04/netease-cloud-music-landing/commit/3c1d260b9b5cb12b9d6d9d9583606befe1ed4ef0)。这两个节点的 README 将其标为尚未发布的本地修改版。
 
 ## 早期设计记录
 
